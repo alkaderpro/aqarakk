@@ -121,10 +121,8 @@ button { font: inherit; }
 
 /* ===== Filters ===== */
 .filters {
-  position: sticky;
-  top: 66px;
-  z-index: 30;
-  background: linear-gradient(180deg, var(--bg) 72%, rgba(251, 248, 243, .6));
+  position: static;
+  background: none;
   padding: 14px 0 12px;
 }
 .filters-in {
@@ -559,4 +557,38 @@ button { font: inherit; }
   .m-cta { display: flex; }
   .detail { padding-bottom: 90px; }
   .site-foot { padding-bottom: 90px; }
+}
+
+
+/* ===== Compact controls (mobile) ===== */
+@media (max-width: 640px) {
+  .filters { padding: 10px 0 8px; }
+  .filters-in {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+  }
+  .search-box { grid-column: 1; }
+  .sort-box { grid-column: 2; }
+  .sort-box label { display: none; }
+  .sort-box select {
+    padding: 9px 8px;
+    font-size: 13px;
+    max-width: 104px;
+    border-radius: 10px;
+  }
+  .filters-bottom { grid-column: 1 / -1; flex-wrap: nowrap; gap: 8px; }
+  .filters-bottom .chips {
+    flex: 1 1 auto;
+    min-width: 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 2px;
+  }
+  .filters-bottom .chips::-webkit-scrollbar { display: none; }
+  .chip { flex: 0 0 auto; padding: 7px 12px; font-size: 13px; }
+  .count { flex: 0 0 auto; font-size: 12px; white-space: nowrap; }
 }
