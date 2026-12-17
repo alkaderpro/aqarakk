@@ -74,11 +74,11 @@ button { font: inherit; }
 }
 .head-nav a:hover { background: var(--gold-soft); color: var(--ink); }
 .head-nav a.is-cta {
-  background: var(--wa);
+  background: #229ed9;
   color: #fff;
-  box-shadow: 0 4px 12px rgba(31, 170, 83, .25);
+  box-shadow: 0 4px 12px rgba(34, 158, 217, .25);
 }
-.head-nav a.is-cta:hover { background: var(--wa-deep); }
+.head-nav a.is-cta:hover { background: #1c8cbf; }
 
 /* ===== Hero ===== */
 .hero {
