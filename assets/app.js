@@ -123,12 +123,5 @@
       if (e.key === "ArrowRight") showLb(current - 1);
     });
 
-    /* ضيف لينك الصفحة لرسالة واتساب */
-    if (location.protocol === "http:" || location.protocol === "https:") {
-      var btns = document.querySelectorAll(".btn-wa");
-      Array.prototype.forEach.call(btns, function (b) {
-        b.href = b.href + encodeURIComponent("\n" + location.href);
-      });
-    }
   }
 })();
