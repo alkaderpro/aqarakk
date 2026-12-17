@@ -592,3 +592,24 @@ button { font: inherit; }
   .chip { flex: 0 0 auto; padding: 7px 12px; font-size: 13px; }
   .count { flex: 0 0 auto; font-size: 12px; white-space: nowrap; }
 }
+
+
+/* ===== Telegram CTA (replaces the personal WhatsApp number) ===== */
+.btn-tg {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: #229ed9;
+  color: #fff;
+  font-size: 16.5px;
+  font-weight: 800;
+  box-shadow: 0 8px 20px rgba(34, 158, 217, .25);
+  transition: .15s ease;
+}
+.btn-tg:hover { background: #1c8cbf; transform: translateY(-1px); }
+.m-cta .btn-tg { width: auto; padding: 11px 16px; font-size: 15px; flex: none; }
+.foot-note { margin: 2px 0 0; font-size: 13px; color: #9aa1ad; }
